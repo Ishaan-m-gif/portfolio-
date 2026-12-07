@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ishaan Gupta — Packaging Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Razor-thin monochrome scroll progress bar -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <main>
+      <!-- PAGE 1: HERO -->
+      <section id="hero" class="hero-section">
+        <div class="container hero-container">
+          <!-- Top Metadata Strip -->
+          <header class="hero-header" data-hero-parallax="meta">
+            <div class="hero-meta-grid">
+              <div class="hero-meta-item" style="--stagger: 0">
+                <p class="mono-label">Currently</p>
+                <p class="hero-meta-value">Available For Hire &amp; Freelance</p>
+              </div>
+              <div class="hero-meta-item" style="--stagger: 1">
+                <p class="mono-label">Based In</p>
+                <p class="hero-meta-value">Bhilai, Chhattisgarh, India</p>
+              </div>
+              <div class="hero-meta-item" style="--stagger: 2">
+                <p class="mono-label">Focus</p>
+                <p class="hero-meta-value">Packaging · Labels · Dielines</p>
+              </div>
+            </div>
+            <div class="hero-hairline"></div>
+          </header>
+
+          <!-- Centered Editorial Portrait -->
+          <div class="hero-portrait-wrap" data-hero-parallax="portrait">
+            <div class="hero-portrait-frame" id="portrait-tilt">
+              <img
+                src="images/portrait.jpg"
+                alt="Ishaan Gupta — Packaging Designer"
+                class="hero-portrait-img"
+              />
+              <div class="portrait-ring" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <!-- Display Headline + Subtext + CTAs + Scroll Indicator -->
+          <div class="hero-bottom" data-hero-parallax="headline">
+            <h1 class="hero-headline">
+              <span class="mask-line" style="--delay: 0.2s">
+                <span class="mask-inner text-white">Packaging</span>
+              </span>
+              <span class="mask-line" style="--delay: 0.28s">
+                <span class="mask-inner text-white">Designer</span>
+              </span>
+              <span class="mask-line" style="--delay: 0.36s">
+                <span class="mask-inner text-muted-display">Crafting Products</span>
+              </span>
+              <span class="mask-line" style="--delay: 0.44s">
+                <span class="mask-inner text-muted-display">That Stand Out.</span>
+              </span>
+            </h1>
+
+            <div class="hero-cta-row">
+              <p class="hero-availability">Available For Hire &amp; Freelance.</p>
+
+              <div class="hero-buttons">
+                <button type="button" class="btn-primary" data-scroll-target="work">
+                  <span>View My Work</span>
+                  <svg class="btn-icon arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 5v14"></path>
+                    <path d="m19 12-7 7-7-7"></path>
+                  </svg>
+                </button>
+
+                <button type="button" class="btn-outline" data-action="download-resume">
+                  <span>Download Resume</span>
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <path d="M12 18v-6"></path>
+                    <path d="m9.5 15.5 2.5 2.5 2.5-2.5"></path>
+                  </svg>
+                </button>
+
+                <button type="button" class="btn-outline" data-scroll-target="contact">
+                  <span>Contact Me</span>
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="hero-scroll-bar">
+              <button type="button" class="scroll-explore-btn" data-scroll-target="about">
+                Scroll To Explore
+              </button>
+
+              <button
+                type="button"
+                aria-label="Scroll to About section"
+                class="scroll-arrow-trigger"
+                data-scroll-target="about"
+              >
+                <span class="scroll-line"></span>
+                <svg class="scroll-bounce-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 5v14"></path>
+                  <path d="m19 12-7 7-7-7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 2: ABOUT -->
+      <section id="about" class="section">
+        <div class="container">
+          <div class="split-layout">
+            <div class="split-left">
+              <span class="section-tag reveal-left" data-parallax="22">(About)</span>
+            </div>
+            <div class="split-right" data-parallax="14">
+              <div class="heading-mask reveal-mask mb-about">
+                <h2 class="section-heading">Packaging Designer.</h2>
+              </div>
+
+              <div class="about-copy">
+                <p class="about-lead reveal-up" style="--delay: 0.08s">
+                  I Am Ishaan Gupta, A Packaging Designer Based In Bhilai,
+                  Chhattisgarh, With Eight Months Of Experience. I Focus On
+                  Packaging Design, Label Design, Dielines, And Print-Ready
+                  Artwork.
+                </p>
+                <p class="about-sub reveal-up" style="--delay: 0.2s">
+                  I Work With CorelDRAW, Adobe Illustrator, Adobe Photoshop, And
+                  AI Tools To Create Clear And Practical Packaging Designs.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 3: SELECTED WORK -->
+      <section id="work" class="section">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="split-left">
+              <span class="section-tag reveal-left" data-parallax="22">(Selected Work)</span>
+            </div>
+            <div class="split-right">
+              <div class="heading-mask reveal-mask">
+                <h2 class="section-heading">Selected Work.</h2>
+              </div>
+            </div>
+          </div>
+
+          <div class="work-grid" data-parallax="16">
+            <!-- Card 01 -->
+            <article class="work-card reveal-up" style="--delay: 0s" data-project-id="luma-shampoo">
+              <div>
+                <div class="work-thumb" data-open-project="luma-shampoo">
+                  <img
+                    src="images/luma-shampoo.jpg"
+                    alt="LUMA — Premium Nourishing Shampoo"
+                    loading="lazy"
+                  />
+                  <div class="work-thumb-overlay" aria-hidden="true"></div>
+                </div>
+                <p class="work-meta">01 · Packaging Design</p>
+                <h3 class="work-title">LUMA — Premium Nourishing Shampoo</h3>
+                <div class="tag-list">
+                  <span class="pill-tag">Label Design</span>
+                  <span class="pill-tag">Branding</span>
+                  <span class="pill-tag">Dieline</span>
+                </div>
+              </div>
+              <div class="work-cta-wrap">
+                <button type="button" class="btn-case-study" data-open-project="luma-shampoo">
+                  <span>View Case Study</span>
+                  <svg class="btn-icon arrow-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Card 02 -->
+            <article class="work-card reveal-up" style="--delay: 0.12s" data-project-id="classic-coffee">
+              <div>
+                <div class="work-thumb" data-open-project="classic-coffee">
+                  <img
+                    src="images/classic-coffee.jpg"
+                    alt="Project 02 — Label Design"
+                    loading="lazy"
+                  />
+                  <div class="work-thumb-overlay" aria-hidden="true"></div>
+                </div>
+                <p class="work-meta">02 · Label Design</p>
+                <h3 class="work-title">Project 02 — Label Design</h3>
+                <div class="tag-list">
+                  <span class="pill-tag">Label Design</span>
+                  <span class="pill-tag">Packaging Design</span>
+                  <span class="pill-tag">Print Artwork</span>
+                </div>
+              </div>
+              <div class="work-cta-wrap">
+                <button type="button" class="btn-case-study" data-open-project="classic-coffee">
+                  <span>View Case Study</span>
+                  <svg class="btn-icon arrow-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Card 03 -->
+            <article class="work-card reveal-up" style="--delay: 0.24s" data-project-id="fresh-drop">
+              <div>
+                <div class="work-thumb" data-open-project="fresh-drop">
+                  <img
+                    src="images/fresh-drop.jpg"
+                    alt="Project 03 — Packaging Design"
+                    loading="lazy"
+                  />
+                  <div class="work-thumb-overlay" aria-hidden="true"></div>
+                </div>
+                <p class="work-meta">03 · Packaging Design · Label Design</p>
+                <h3 class="work-title">Project 03 — Packaging Design</h3>
+                <div class="tag-list">
+                  <span class="pill-tag">Packaging Design</span>
+                  <span class="pill-tag">Label Design</span>
+                  <span class="pill-tag">Brand Presentation</span>
+                </div>
+              </div>
+              <div class="work-cta-wrap">
+                <button type="button" class="btn-case-study" data-open-project="fresh-drop">
+                  <span>View Case Study</span>
+                  <svg class="btn-icon arrow-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 4: SERVICES -->
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="split-left">
+              <span class="section-tag reveal-left" data-parallax="22">(Services)</span>
+            </div>
+            <div class="split-right">
+              <div class="heading-mask reveal-mask">
+                <h2 class="section-heading">Services.</h2>
+              </div>
+            </div>
+          </div>
+
+          <div class="services-list" data-parallax="14">
+            <div class="hairline reveal-line"></div>
+
+            <div class="service-row reveal-up" style="--delay: 0s">
+              <div class="service-num">01</div>
+              <div class="service-name">Packaging Design</div>
+              <div class="service-detail">
+                <p>End-To-End Packaging Design From Structural Dieline To Print-Ready Artwork.</p>
+                <div class="tag-list">
+                  <span class="pill-tag">Dieline</span>
+                  <span class="pill-tag">Surface Artwork</span>
+                  <span class="pill-tag">Print-Ready Files</span>
+                </div>
+              </div>
+            </div>
+            <div class="hairline reveal-line" style="--delay: 0.05s"></div>
+
+            <div class="service-row reveal-up" style="--delay: 0.07s">
+              <div class="service-num">02</div>
+              <div class="service-name">Label Design</div>
+              <div class="service-detail">
+                <p>Label Artwork For Beverage, Food, Cosmetic, And Consumer Product Categories.</p>
+                <div class="tag-list">
+                  <span class="pill-tag">Master Label</span>
+                  <span class="pill-tag">Variant System</span>
+                  <span class="pill-tag">Mockups</span>
+                </div>
+              </div>
+            </div>
+            <div class="hairline reveal-line" style="--delay: 0.1s"></div>
+
+            <div class="service-row reveal-up" style="--delay: 0.14s">
+              <div class="service-num">03</div>
+              <div class="service-name">Product Branding</div>
+              <div class="service-detail">
+                <p>Brand Identity Systems For Product Lines — Wordmark, Typography, And Packaging Application.</p>
+                <div class="tag-list">
+                  <span class="pill-tag">Identity System</span>
+                  <span class="pill-tag">Application Rules</span>
+                  <span class="pill-tag">Packaging Toolkit</span>
+                </div>
+              </div>
+            </div>
+            <div class="hairline reveal-line" style="--delay: 0.15s"></div>
+
+            <div class="service-row reveal-up" style="--delay: 0.21s">
+              <div class="service-num">04</div>
+              <div class="service-name">Logo Design</div>
+              <div class="service-detail">
+                <p>Logos And Wordmarks Crafted For Print And Product Application.</p>
+                <div class="tag-list">
+                  <span class="pill-tag">Vector Logo</span>
+                  <span class="pill-tag">Construction Guide</span>
+                  <span class="pill-tag">Clear-Space Rules</span>
+                </div>
+              </div>
+            </div>
+            <div class="hairline reveal-line" style="--delay: 0.2s"></div>
+
+            <div class="service-row reveal-up" style="--delay: 0.28s">
+              <div class="service-num">05</div>
+              <div class="service-name">Social Media Design</div>
+              <div class="service-detail">
+                <p>Social Media Templates That Extend A Product Brand Into Feed And Story Formats.</p>
+                <div class="tag-list">
+                  <span class="pill-tag">Feed Templates</span>
+                  <span class="pill-tag">Story Templates</span>
+                  <span class="pill-tag">Brand Assets</span>
+                </div>
+              </div>
+            </div>
+            <div class="hairline reveal-line" style="--delay: 0.25s"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 5: DESIGN PROCESS -->
+      <section id="process" class="section">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="split-left">
+              <span class="section-tag reveal-left" data-parallax="22">(Process)</span>
+            </div>
+            <div class="split-right">
+              <div class="heading-mask reveal-mask">
+                <h2 class="section-heading">Design Process.</h2>
+              </div>
+            </div>
+          </div>
+
+          <div class="process-grid reveal-up" data-parallax="14">
+            <div class="process-card reveal-up" style="--delay: 0s">
+              <span class="process-num">01</span>
+              <h3 class="process-title">Brief &amp; Discovery</h3>
+              <p class="process-desc">
+                Every Engagement Begins With A Written Brief Covering Product,
+                Audience, Retail Context, And Production Constraints.
+              </p>
+            </div>
+
+            <div class="process-card reveal-up" style="--delay: 0.08s">
+              <span class="process-num">02</span>
+              <h3 class="process-title">Research &amp; Reference</h3>
+              <p class="process-desc">
+                A Short Research Phase Surveys Competing Work, Regulatory
+                Requirements, And Reference From Adjacent Categories.
+              </p>
+            </div>
+
+            <div class="process-card reveal-up" style="--delay: 0.16s">
+              <span class="process-num">03</span>
+              <h3 class="process-title">Dieline &amp; Structure</h3>
+              <p class="process-desc">
+                Before Surface Artwork, The Structure Is Signed Off. Dielines Are
+                Drawn With Separate Cut, Fold, Glue, And Bleed Layers.
+              </p>
+            </div>
+
+            <div class="process-card reveal-up" style="--delay: 0.24s">
+              <span class="process-num">04</span>
+              <h3 class="process-title">Artwork &amp; Typography</h3>
+              <p class="process-desc">
+                Surface Artwork Is Built On Top Of The Approved Structure.
+                Typographic Hierarchy And Brand Mark Placement Are Resolved In
+                Vector Software.
+              </p>
+            </div>
+
+            <div class="process-card reveal-up" style="--delay: 0.32s">
+              <span class="process-num">05</span>
+              <h3 class="process-title">Mockup &amp; Validation</h3>
+              <p class="process-desc">
+                Artwork Is Validated Against The Assembled Pack Under Realistic
+                Lighting. Mockups Serve As The Primary Review Artifact.
+              </p>
+            </div>
+
+            <div class="process-card reveal-up" style="--delay: 0.4s">
+              <span class="process-num">06</span>
+              <h3 class="process-title">Print-Ready Handover</h3>
+              <p class="process-desc">
+                The Engagement Closes With A Print-Ready Artwork Package —
+                Vector Files, Dielines, Mockups, And A Short Specification
+                Document.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 6: SKILLS -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="split-left">
+              <span class="section-tag reveal-left" data-parallax="22">(Skills)</span>
+            </div>
+            <div class="split-right">
+              <div class="heading-mask reveal-mask">
+                <h2 class="section-heading">Skills.</h2>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-grid" data-parallax="14">
+            <div class="skill-item reveal-up" style="--delay: 0s">
+              <div class="skill-row">
+                <div class="skill-left">
+                  <span class="skill-num">01</span>
+                  <span class="skill-name">Packaging Design</span>
+                </div>
+                <span class="skill-level">Focused Practice</span>
+              </div>
+              <div class="hairline reveal-line"></div>
+            </div>
+
+            <div class="skill-item reveal-up" style="--delay: 0.06s">
+              <div class="skill-row">
+                <div class="skill-left">
+                  <span class="skill-num">02</span>
+                  <span class="skill-name">Label Design</span>
+                </div>
+                <span class="skill-level">Daily Discipline</span>
+              </div>
+              <div class="hairline reveal-line" style="--delay: 0.04s"></div>
+            </div>
+
+            <div class="skill-item reveal-up" style="--delay: 0.12s">
+              <div class="skill-row">
+                <div class="skill-left">
+                  <span class="skill-num">03</span>
+                  <span class="skill-name">Dieline Creation</span>
+                </div>
+                <span class="skill-level">Production-Ready</span>
+              </div>
+              <div class="hairline reveal-line" style="--delay: 0.08s"></div>
+            </div>
+
+            <div class="skill-item reveal-up" style="--delay: 0.18s">
+              <div class="skill-row">
+                <div class="skill-left">
+                  <span class="skill-num">04</span>
+                  <span class="skill-name">Brand Identity</span>
+                </div>
+                <span class="skill-level">Working Knowledge</span>
+              </div>
+              <div class="hairline reveal-line" style="--delay: 0.12s"></div>
+            </div>
+
+            <div class="skill-item reveal-up" style="--delay: 0.24s">
+              <div class="skill-row">
+                <div class="skill-left">
+                  <span class="skill-num">05</span>
+                  <span class="skill-name">Print Preparation</span>
+                </div>
+                <span class="skill-level">Print-Ready Output</span>
+              </div>
+              <div class="hairline reveal-line" style="--delay: 0.16s"></div>
+            </div>
+
+            <div class="skill-item reveal-up" style="--delay: 0.3s">
+              <div class="skill-row">
+                <div class="skill-left">
+                  <span class="skill-num">06</span>
+                  <span class="skill-name">Typography</span>
+                </div>
+                <span class="skill-level">Core Skill</span>
+              </div>
+              <div class="hairline reveal-line" style="--delay: 0.2s"></div>
+            </div>
+
+            <div class="skill-item reveal-up" style="--delay: 0.36s">
+              <div class="skill-row">
+                <div class="skill-left">
+                  <span class="skill-num">07</span>
+                  <span class="skill-name">Color Theory</span>
+                </div>
+                <span class="skill-level">Core Skill</span>
+              </div>
+              <div class="hairline reveal-line" style="--delay: 0.24s"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 7: SOFTWARE -->
+      <section id="software" class="section">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="split-left">
+              <span class="section-tag reveal-left" data-parallax="22">(Tools)</span>
+            </div>
+            <div class="split-right">
+              <div class="heading-mask reveal-mask">
+                <h2 class="section-heading">Software.</h2>
+              </div>
+            </div>
+          </div>
+
+          <div class="software-grid" data-parallax="14">
+            <!-- Design Software -->
+            <div class="software-col">
+              <p class="software-col-label reveal-up">Design Software</p>
+              <div class="hairline reveal-line"></div>
+
+              <div class="software-row reveal-up" style="--delay: 0.08s">
+                <h3 class="software-name">CorelDRAW</h3>
+                <p class="software-desc">Dielines, Structural Artwork, Print-Ready Layout.</p>
+              </div>
+              <div class="hairline reveal-line" style="--delay: 0.08s"></div>
+
+              <div class="software-row reveal-up" style="--delay: 0.16s">
+                <h3 class="software-name">Adobe Illustrator</h3>
+                <p class="software-desc">Label Artwork, Typographic Systems, Vector Identity.</p>
+              </div>
+              <div class="hairline reveal-line" style="--delay: 0.14s"></div>
+
+              <div class="software-row reveal-up" style="--delay: 0.24s">
+                <h3 class="software-name">Adobe Photoshop</h3>
+                <p class="software-desc">Mockups, Print Finishing, Image Preparation.</p>
+              </div>
+            </div>
+
+            <!-- AI Tools -->
+            <div class="software-col">
+              <p class="software-col-label reveal-up" style="--delay: 0.1s">AI Tools</p>
+              <div class="hairline reveal-line" style="--delay: 0.1s"></div>
+
+              <div class="software-row reveal-up" style="--delay: 0.18s">
+                <h3 class="software-name">ChatGPT</h3>
+                <p class="software-desc">Research, Naming Exploration, Copy Refinement.</p>
+              </div>
+              <div class="hairline reveal-line" style="--delay: 0.16s"></div>
+
+              <div class="software-row reveal-up" style="--delay: 0.26s">
+                <h3 class="software-name">Other AI Tools</h3>
+                <p class="software-desc">Reference Generation, Ideation Support, Drafting.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 8: EXPERIENCE -->
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="split-left">
+              <span class="section-tag reveal-left" data-parallax="22">(Experience)</span>
+            </div>
+            <div class="split-right">
+              <div class="heading-mask reveal-mask">
+                <h2 class="section-heading">Experience.</h2>
+              </div>
+            </div>
+          </div>
+
+          <div class="experience-list" data-parallax="14">
+            <div class="hairline reveal-line"></div>
+
+            <div class="experience-row reveal-up" style="--delay: 0s">
+              <div class="exp-left">
+                <p class="exp-period">Present</p>
+                <div class="exp-status">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  <span>Active</span>
+                </div>
+              </div>
+              <div class="exp-right">
+                <h3 class="exp-title">Independent Practice</h3>
+                <p class="exp-subtitle">Packaging Design — Self-Initiated</p>
+                <p class="exp-desc">
+                  Building A Focused Packaging Practice Around Label Design,
+                  Dielines, And Print-Ready Artwork.
+                </p>
+              </div>
+            </div>
+            <div class="hairline reveal-line" style="--delay: 0.06s"></div>
+
+            <div class="experience-row reveal-up" style="--delay: 0.1s">
+              <div class="exp-left">
+                <p class="exp-period">Recent</p>
+              </div>
+              <div class="exp-right">
+                <h3 class="exp-title">Packaging Design — Early Practice</h3>
+                <p class="exp-subtitle">Eight Months</p>
+                <p class="exp-desc">
+                  Eight Months Of Focused Work Across Labels, Dielines, And
+                  Surface Artwork.
+                </p>
+              </div>
+            </div>
+            <div class="hairline reveal-line" style="--delay: 0.12s"></div>
+
+            <div class="experience-row reveal-up" style="--delay: 0.2s">
+              <div class="exp-left">
+                <p class="exp-period">Ongoing</p>
+              </div>
+              <div class="exp-right">
+                <h3 class="exp-title">Building Toward A Studio</h3>
+                <p class="exp-subtitle">Long-Term Goal</p>
+                <p class="exp-desc">
+                  Working Toward Founding An Independent Packaging Design Company.
+                </p>
+              </div>
+            </div>
+            <div class="hairline reveal-line" style="--delay: 0.18s"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 9: RESUME -->
+      <section id="resume" class="section">
+        <div class="container">
+          <div class="split-layout">
+            <div class="split-left">
+              <span class="section-tag reveal-left" data-parallax="22">(Resume)</span>
+            </div>
+            <div class="split-right" data-parallax="14">
+              <div class="heading-mask reveal-mask mb-resume">
+                <h2 class="section-heading">Resume.</h2>
+              </div>
+
+              <div class="resume-buttons reveal-up" style="--delay: 0.12s">
+                <button type="button" class="btn-primary" data-action="download-resume">
+                  <span>Download Resume</span>
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <path d="M12 18v-6"></path>
+                    <path d="m9.5 15.5 2.5 2.5 2.5-2.5"></path>
+                  </svg>
+                </button>
+
+                <button type="button" class="btn-outline" data-action="view-resume">
+                  <span>View Resume</span>
+                  <svg class="btn-icon arrow-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" x2="21" y1="14" y2="3"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAGE 10: CONTACT -->
+      <section id="contact" class="section section-contact">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="split-left">
+              <span class="section-tag reveal-left" data-parallax="22">(Contact)</span>
+            </div>
+            <div class="split-right">
+              <div class="heading-mask reveal-mask">
+                <h2 class="section-heading">Contact.</h2>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-grid" data-parallax="14">
+            <!-- Left Contact Cards -->
+            <div class="contact-cards">
+              <a
+                href="mailto:ishaanx.64@gmail.com"
+                class="contact-card reveal-up"
+                style="--delay: 0.05s"
+              >
+                <div class="contact-card-left">
+                  <div class="contact-icon-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="contact-label">Email</p>
+                    <p class="contact-value">ishaanx.64@gmail.com</p>
+                  </div>
+                </div>
+                <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+
+              <a
+                href="https://wa.me/919340640703"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-card reveal-up"
+                style="--delay: 0.14s"
+              >
+                <div class="contact-card-left">
+                  <div class="contact-icon-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="contact-label">WhatsApp</p>
+                    <p class="contact-value">+91 9340640703</p>
+                  </div>
+                </div>
+                <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+
+            <!-- Right Form -->
+            <form id="contact-form" class="contact-form reveal-up" style="--delay: 0.12s">
+              <div class="form-row-two">
+                <div class="form-field">
+                  <label for="name">Your Name *</label>
+                  <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    required
+                    placeholder="Full Name"
+                  />
+                </div>
+
+                <div class="form-field">
+                  <label for="email">Email *</label>
+                  <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    required
+                    placeholder="you@company.com"
+                  />
+                </div>
+              </div>
+
+              <div class="form-field form-spacer">
+                <label for="company">Company / Organisation</label>
+                <input
+                  id="company"
+                  name="company"
+                  type="text"
+                  placeholder="Optional"
+                />
+              </div>
+
+              <div class="form-field form-spacer">
+                <label for="brief">Project Brief *</label>
+                <textarea
+                  id="brief"
+                  name="brief"
+                  rows="4"
+                  required
+                  placeholder="Tell Me About The Product, The Timeline, And What You Need."
+                ></textarea>
+              </div>
+
+              <div class="form-footer">
+                <span id="form-status" class="form-status">* Required Fields</span>
+                <button type="submit" class="btn-primary">
+                  <span>Send Message</span>
+                  <svg class="btn-icon arrow-diag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m22 2-7 20-4-9-9-4Z"></path>
+                    <path d="M22 2 11 13"></path>
+                  </svg>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- CASE STUDY MODAL -->
+    <div id="case-study-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="modal-panel" id="case-study-panel">
+        <div class="modal-header">
+          <div>
+            <p class="mono-label" id="cs-meta"></p>
+            <h3 class="modal-title" id="cs-title"></h3>
+          </div>
+          <button type="button" class="modal-close" data-close-modal="case-study-modal" aria-label="Close case study">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div class="modal-image-wrap">
+          <img id="cs-image" src="" alt="" />
+        </div>
+
+        <div class="modal-meta-grid">
+          <div>
+            <p class="mono-label">Client / Brief</p>
+            <p class="modal-meta-text" id="cs-client"></p>
+          </div>
+          <div>
+            <p class="mono-label">Scope</p>
+            <p class="modal-meta-text" id="cs-scope"></p>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <p class="mono-label">Overview</p>
+          <p class="modal-body-text" id="cs-overview"></p>
+        </div>
+
+        <div class="modal-section">
+          <p class="mono-label">Deliverables</p>
+          <ul class="modal-deliverables" id="cs-deliverables"></ul>
+        </div>
+
+        <div class="modal-footer">
+          <div class="tag-list" id="cs-tools"></div>
+          <button type="button" class="btn-primary" data-close-modal="case-study-modal">
+            Close Case Study
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESUME PREVIEW MODAL -->
+    <div id="resume-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="modal-panel">
+        <div class="modal-header">
+          <div>
+            <p class="mono-label">(Resume Preview)</p>
+            <h3 class="modal-title">Ishaan Gupta</h3>
+            <p class="resume-modal-sub">Packaging Designer · Bhilai, Chhattisgarh, India</p>
+            <p class="mono-label" style="margin-top: 4px">ishaanx.64@gmail.com · +91 9340640703</p>
+          </div>
+          <div class="modal-header-actions">
+            <button type="button" class="btn-primary" data-action="download-resume">
+              <span>Download PDF</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <path d="M12 18v-6"></path>
+                <path d="m9.5 15.5 2.5 2.5 2.5-2.5"></path>
+              </svg>
+            </button>
+            <button type="button" class="modal-close" data-close-modal="resume-modal" aria-label="Close resume preview">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="modal-section border-bottom-subtle">
+          <p class="mono-label">Profile</p>
+          <p class="modal-body-text">
+            I Am Ishaan Gupta, A Packaging Designer Based In Bhilai, Chhattisgarh,
+            With Eight Months Of Experience. I Focus On Packaging Design, Label
+            Design, Dielines, And Print-Ready Artwork. I Work With CorelDRAW,
+            Adobe Illustrator, Adobe Photoshop, And AI Tools To Create Clear And
+            Practical Packaging Designs.
+          </p>
+        </div>
+
+        <div class="modal-section border-bottom-subtle">
+          <p class="mono-label">Experience</p>
+          <div class="resume-exp-list">
+            <div class="resume-exp-item">
+              <span class="mono-label">Present</span>
+              <div>
+                <p class="resume-exp-title">Independent Practice — <span>Packaging Design — Self-Initiated</span></p>
+                <p class="resume-exp-desc">Building A Focused Packaging Practice Around Label Design, Dielines, And Print-Ready Artwork.</p>
+              </div>
+            </div>
+            <div class="resume-exp-item">
+              <span class="mono-label">Recent</span>
+              <div>
+                <p class="resume-exp-title">Packaging Design — Early Practice — <span>Eight Months</span></p>
+                <p class="resume-exp-desc">Eight Months Of Focused Work Across Labels, Dielines, And Surface Artwork.</p>
+              </div>
+            </div>
+            <div class="resume-exp-item">
+              <span class="mono-label">Ongoing</span>
+              <div>
+                <p class="resume-exp-title">Building Toward A Studio — <span>Long-Term Goal</span></p>
+                <p class="resume-exp-desc">Working Toward Founding An Independent Packaging Design Company.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="resume-two-col">
+          <div>
+            <p class="mono-label">Skills</p>
+            <ul class="resume-skill-list">
+              <li><span>Packaging Design</span><span class="mono-label">Focused Practice</span></li>
+              <li><span>Label Design</span><span class="mono-label">Daily Discipline</span></li>
+              <li><span>Dieline Creation</span><span class="mono-label">Production-Ready</span></li>
+              <li><span>Brand Identity</span><span class="mono-label">Working Knowledge</span></li>
+              <li><span>Print Preparation</span><span class="mono-label">Print-Ready Output</span></li>
+              <li><span>Typography</span><span class="mono-label">Core Skill</span></li>
+              <li><span>Color Theory</span><span class="mono-label">Core Skill</span></li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="mono-label">Software &amp; AI</p>
+            <ul class="resume-tool-list">
+              <li><strong>CorelDRAW:</strong> Dielines, Structural Artwork, Print-Ready Layout.</li>
+              <li><strong>Adobe Illustrator:</strong> Label Artwork, Typographic Systems, Vector Identity.</li>
+              <li><strong>Adobe Photoshop:</strong> Mockups, Print Finishing, Image Preparation.</li>
+              <li><strong>ChatGPT:</strong> Research, Naming Exploration, Copy Refinement.</li>
+              <li><strong>Other AI Tools:</strong> Reference Generation, Ideation Support, Drafting.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="modal-footer" style="margin-top: 24px">
+          <div class="tag-list">
+            <span class="pill-tag">Packaging Design</span>
+            <span class="pill-tag">Label Design</span>
+            <span class="pill-tag">Product Branding</span>
+            <span class="pill-tag">Logo Design</span>
+            <span class="pill-tag">Social Media Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
